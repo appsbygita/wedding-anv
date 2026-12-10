@@ -51,7 +51,7 @@ export default function MessageBoard() {
       className="bg-cream rounded-3xl p-6 sm:p-10 shadow-sm border border-terracotta/15"
     >
       <div className="text-center mb-8">
-        <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-terracotta">
+        <h2 className="font-serif text-3xl sm:text-4xl font-normal text-terracotta">
           Untaian Salam
         </h2>
         <p className="text-sm text-charcoal/70 mt-1">Sampaikan pesan dan ucapan selamat</p>

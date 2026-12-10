@@ -6,8 +6,8 @@ export default function InfoCards() {
           📅
         </div>
         <h3 className="font-semibold text-xs uppercase tracking-wider text-eucalyptus">Tanggal</h3>
-        <p className="text-charcoal font-medium">Sabtu, 7 November 2026</p>
-        <p className="text-xs text-charcoal/60">16:00 WIB - selesai</p>
+        <p className="text-charcoal font-medium">Sabtu, 23 Januari 2027</p>
+        <p className="text-xs text-charcoal/60">10:30 WIB - selesai</p>
       </div>
 
       <div className="bg-cream p-6 rounded-2xl shadow-sm border border-terracotta/10 text-center space-y-1">
@@ -15,9 +15,12 @@ export default function InfoCards() {
           📍
         </div>
         <h3 className="font-semibold text-xs uppercase tracking-wider text-eucalyptus">Tempat</h3>
-        <p className="text-charcoal font-medium">Umatis Resto & Venue, BSD</p>
+        <p className="text-charcoal font-medium">Roemah Umara Veteran
+          <br/>
+          Jl. Veteran Raya no. 51
+        </p>
         <a
-          href="https://maps.app.goo.gl/Dyg1CyrJBfbqGfA49"
+          href="https://maps.app.goo.gl/1XKnK1uE14Moqis28"
           target="_blank"
           rel="noopener noreferrer"
           className="text-xs text-charcoal/60 hover:underline"

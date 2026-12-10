@@ -39,10 +39,10 @@ export default function RsvpForm() {
       className="bg-cream rounded-3xl p-6 sm:p-10 shadow-sm border border-terracotta/15"
     >
       <div className="text-center mb-8">
-        <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-terracotta">
-          Kindly Respond
+        <h2 className="font-serif text-3xl sm:text-4xl font-normal text-terracotta">
+          Konfirmasi Kehadiran
         </h2>
-        <p className="text-lg text-charcoal/70 mt-1">Mohon RSVP sebelum 31 Oktober 2026</p>
+        {/* <p className="text-lg text-charcoal/70 mt-1">Mohon RSVP sebelum 31 Oktober 2026</p> */}
       </div>
 
       {guest === null || guest === undefined || guest.name === undefined ? (

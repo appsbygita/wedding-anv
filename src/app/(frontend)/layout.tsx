@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Plus_Jakarta_Sans, Playfair_Display } from 'next/font/google'
+import { Plus_Jakarta_Sans, Playfair_Display, Niconne } from 'next/font/google'
 //import './globals.css'
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -8,10 +8,11 @@ const plusJakarta = Plus_Jakarta_Sans({
   display: 'swap',
 })
 
-const playfair = Playfair_Display({
+const playfair = Niconne({
   subsets: ['latin'],
   variable: '--font-serif',
   display: 'swap',
+  weight: '400'
 })
 
 export const metadata: Metadata = {

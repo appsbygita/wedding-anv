@@ -6,8 +6,8 @@
 
 @layer base {
   body {
-    background-color: var(--color-cream);
-    background-image: url(/img/toys-15.svg);
+    /* background-color: #D89A9E; */
+    background-image: url(/img/bg-blue.webp);
     /* This is mostly intended for prototyping; please download the pattern and re-host for production environments. Thank you! */
     color: #333333;
     font-family: var(--font-sans), system-ui, sans-serif;
@@ -17,8 +17,8 @@
 @theme {
   --color-terracota: #d98a6c;
   --color-muted-peach: #f4a261;
-  --color-cream: #fdf6ec;
-  --color-eucalyptus: #4a5d4e;
+  --color-cream: #F7F9F7;
+  --color-eucalyptus: #14223d;
 }
 
 @keyframes fadeIn {
