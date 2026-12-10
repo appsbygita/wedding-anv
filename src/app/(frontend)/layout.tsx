@@ -16,9 +16,9 @@ const playfair = Niconne({
 })
 
 export const metadata: Metadata = {
-  title: 'Undangan Ibadah Syukur Dave Aditya dan Poppy',
+  title: 'Undangan Ibadah Syukur Wedding Anniversary Jakub dan Susana',
   description:
-    'Mengundang Anda untuk merayakan momen bahagia kami dalam menyambut kehadiran buah hati kami.',
+    'Mari merayakan momen bahagia kami dalam memperingati 60 tahun pernikahan.',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
