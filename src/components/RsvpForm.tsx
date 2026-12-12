@@ -42,11 +42,11 @@ export default function RsvpForm() {
         <h2 className="font-serif text-3xl sm:text-4xl font-normal text-terracotta">
           Konfirmasi Kehadiran
         </h2>
-        {/* <p className="text-lg text-charcoal/70 mt-1">Mohon RSVP sebelum 31 Oktober 2026</p> */}
+        <p className="text-lg text-charcoal/70 mt-1">Mohon RSVP sebelum 16 Januari 2027</p>
       </div>
 
       {guest === null || guest === undefined || guest.name === undefined ? (
-        <p className="text-center text-charcoal/70">Mohon cek kembali link yang Anda gunakan.</p>
+        <p className="text-center text-charcoal/70">(Mohon cek kembali link yang Anda gunakan)</p>
       ) : guest?.done === 'yes' ? (
         <div className="text-center">
           <h3 className="text-2xl font-bold mb-4">{guest.name}</h3>
@@ -174,7 +174,7 @@ export default function RsvpForm() {
           <button
             type="submit"
             disabled={loading}
-            className="w-full bg-eucalyptus hover:cursor-pointer hover:bg-terracotta-dark text-white font-semibold py-3.5 px-6 rounded-xl shadow-md transition duration-200 transform active:scale-[0.99] disabled:opacity-50"
+            className="w-full bg-eucalyptus hover:cursor-pointer hover:bg-terracotta-dark text-black font-semibold py-3.5 px-6 rounded-xl shadow-md transition duration-200 transform active:scale-[0.99] disabled:opacity-50"
           >
             {loading ? 'Mengirim...' : 'Kirim Konfirmasi'}
           </button>
@@ -186,6 +186,17 @@ export default function RsvpForm() {
           <p className="text-xs mt-1">Kami menantikan kehadiran Anda!</p>
         </div>
       )}
+
+      <p className="text-center text-charcoal/80 text-sm sm:text-base leading-relaxed max-w-xl mx-auto mb-6 mt-20">
+        Kehadiran dan doa Bapak/Ibu/Saudara/i sangat berarti dan akan melengkapi sukacita kami.
+      </p>
+      <p className="text-center text-charcoal/80 text-sm sm:text-base leading-relaxed max-w-xl mx-auto">
+        Dengan kasih dan penuh syukur,
+        <br />
+        Jakub & Susana
+        <br />
+        beserta seluruh keluarga
+      </p>
     </section>
   )
 }

@@ -36,7 +36,7 @@ export default function BookLoader({ onOpen }: { onOpen: (value: boolean) => voi
         <div className="absolute left-0 top-0 bottom-0 w-5 bg-linear-to-r from-terracotta-dark/20 to-transparent z-10" />
 
         {/* 3D Flipping Front Cover */}
-        <div className="book-cover absolute inset-0 bg-[#14223d] rounded-r-2xl border-l-8 border-terracotta-dark shadow-2xl flex flex-col items-center justify-between p-8 text-white z-20">
+        <div className="book-cover absolute inset-0 bg-[#97c1e6] rounded-r-2xl border-l-8 border-terracotta-dark shadow-2xl flex flex-col items-center justify-between p-8 text-white z-20">
           <div className="w-full h-full border border-peach-light/40 rounded-lg p-6 flex flex-col items-center justify-between">
             <span className="text-xs uppercase tracking-widest text-cream font-semibold">
               Kepada
@@ -64,9 +64,7 @@ export default function BookLoader({ onOpen }: { onOpen: (value: boolean) => voi
 
         {/* Inside Right Page Content */}
         <div className="space-y-3 p-4">
-          <h3 className="font-serif text-2xl text-terracotta font-semibold">
-            Welcome Guests
-          </h3>
+          <h3 className="font-serif text-2xl text-terracotta font-semibold">Welcome Guests</h3>
           <p className="text-xs text-charcoal/70 leading-relaxed">
             Preparing the celebration details for you...
           </p>

@@ -95,7 +95,7 @@ export default function MessageBoard() {
         <button
           type="submit"
           disabled={isPending}
-          className="w-full bg-eucalyptus hover:cursor-pointer hover:bg-terracotta-dark text-white font-semibold py-3.5 px-6 rounded-xl shadow-md transition duration-200 transform active:scale-[0.99] disabled:opacity-50"
+          className="w-full bg-eucalyptus hover:cursor-pointer hover:bg-terracotta-dark text-black font-semibold py-3.5 px-6 rounded-xl shadow-md transition duration-200 transform active:scale-[0.99] disabled:opacity-50"
         >
           {isPending ? 'Mengirim...' : 'Kirim Pesan'}
         </button>

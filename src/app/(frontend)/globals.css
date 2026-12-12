@@ -7,7 +7,7 @@
 @layer base {
   body {
     /* background-color: #D89A9E; */
-    background-image: url(/img/bg-blue.webp);
+    background-image: url(/img/icy-blue-300.webp);
     /* This is mostly intended for prototyping; please download the pattern and re-host for production environments. Thank you! */
     color: #333333;
     font-family: var(--font-sans), system-ui, sans-serif;
@@ -17,8 +17,8 @@
 @theme {
   --color-terracota: #d98a6c;
   --color-muted-peach: #f4a261;
-  --color-cream: #F7F9F7;
-  --color-eucalyptus: #14223d;
+  --color-cream: #f7f9f7;
+  --color-eucalyptus: #97c1e6;
 }
 
 @keyframes fadeIn {

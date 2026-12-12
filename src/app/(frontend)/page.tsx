@@ -27,8 +27,8 @@ export default function Home() {
         <Suspense>
           <RsvpForm />
         </Suspense>
-        <CountdownClock />
         {/* <InvitingStatement /> */}
+        <CountdownClock />
         <Suspense>
           <MessageBoard />
         </Suspense>

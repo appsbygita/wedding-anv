@@ -17,7 +17,7 @@ export default function Schedule() {
             10:30 WIB
           </span>
           {/* <h3 className="font-semibold text-base text-charcoal">Kedatangan</h3> */}
-          <p className="text-base text-eucalyptus">Kedatangan tamu undangan.</p>
+          <p className="text-base text-terracotta">Kedatangan tamu undangan.</p>
         </div>
 
         <div className="relative pl-6">
@@ -26,16 +26,16 @@ export default function Schedule() {
             11:00 WIB
           </span>
           {/* <h3 className="font-semibold text-base text-charcoal">Ibadah Syukur dimulai</h3> */}
-          <p className="text-base text-eucalyptus">Ibadah Syukur dimulai.</p>
+          <p className="text-base text-terracotta">Ibadah Syukur dimulai.</p>
         </div>
 
         <div className="relative pl-6">
           <div className="absolute -left-2.25 top-1 w-4 h-4 rounded-full bg-eucalyptus border-4 border-white" />
           <span className="sm:absolute sm:-left-32 sm:top-0 text-xs font-bold text-eucalyptus tracking-wider uppercase">
-            12:00 WIB
+            12:15 WIB
           </span>
           {/* <h3 className="font-semibold text-base text-charcoal">Ramah tamah</h3> */}
-          <p className="text-base text-eucalyptus">Ramah tamah dan makan siang bersama.</p>
+          <p className="text-base text-terracotta">Ramah Tamah dan makan siang bersama.</p>
         </div>
       </div>
     </section>
