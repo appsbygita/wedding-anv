@@ -40,7 +40,7 @@ export default function AudioPlayer({ isOpened }: { isOpened: boolean }) {
         )}
       </button>
       <audio autoPlay loop ref={audioRef}>
-        <source src="/audio/piano.mp3" type="audio/mpeg" />
+        <source src="/audio/piano-nointro.mp3" type="audio/mpeg" />
       </audio>
     </div>
   )
