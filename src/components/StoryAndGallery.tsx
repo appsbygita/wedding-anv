@@ -11,7 +11,7 @@ export default function StoryAndGallery() {
           Mazmur 136:1
         </p>
         <div className="overflow-hidden rounded-3xl w-fit mx-auto mt-6">
-          <Image src="/img/pic-500.gif" alt="Jakub & Susana" width={500} height={500} />
+          <Image src="/img/pic-blue.gif" alt="Jakub & Susana" width={500} height={500} />
         </div>
         <p className="text-charcoal/80 text-sm sm:text-base leading-relaxed max-w-xl mx-auto">
           Dengan penuh sukacita dan ucapan syukur kepada Tuhan, kami,
