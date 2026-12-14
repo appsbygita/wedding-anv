@@ -7,7 +7,7 @@ export default function HeroHeader() {
         </span>
         <br />
         {/* <span className="bg-cream inline-block tracking-widest bg-peach-light rounded-full border border-terracotta/10 px-3.5 py-1.5"> */}
-        <h1 className="font-serif text-6xl sm:text-7xl font-normal text-charcoal tracking-tigh mb-6">
+        <h1 className="font-serif text-5xl sm:text-7xl font-normal text-charcoal tracking-tigh mb-6">
           Ibadah Syukur &<br /> Peringatan 60 Tahun Pernikahan
         </h1>
         {/* </span> */}
