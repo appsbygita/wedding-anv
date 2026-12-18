@@ -17,8 +17,8 @@
 @theme {
   --color-terracota: #d98a6c;
   --color-muted-peach: #f4a261;
-  --color-cream: #edf7ff;
-  --color-eucalyptus: #97c1e6;
+  --color-cream: #fafcff;
+  --color-eucalyptus: #b2caf0;
 }
 
 @keyframes fadeIn {
