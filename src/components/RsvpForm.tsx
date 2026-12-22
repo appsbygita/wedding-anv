@@ -42,7 +42,7 @@ export default function RsvpForm() {
         <h2 className="font-serif text-3xl sm:text-4xl font-normal text-terracotta">
           Konfirmasi Kehadiran
         </h2>
-        <p className="text-lg text-charcoal/70 mt-1">Mohon RSVP sebelum 16 Januari 2027</p>
+        <p className="text-lg text-charcoal/70 mt-1">Mohon RSVP sebelum Minggu, 10 Januari 2027</p>
       </div>
 
       {guest === null || guest === undefined || guest.name === undefined ? (
