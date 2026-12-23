@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import { Plus_Jakarta_Sans, Playfair_Display, Niconne } from 'next/font/google'
 
-
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
   variable: '--font-sans',
@@ -12,13 +11,12 @@ const playfair = Niconne({
   subsets: ['latin'],
   variable: '--font-serif',
   display: 'swap',
-  weight: '400'
+  weight: '400',
 })
 
 export const metadata: Metadata = {
-  title: 'Undangan Ibadah Syukur Wedding Anniversary Jakub dan Susana',
-  description:
-    'Mari merayakan momen bahagia kami dalam memperingati 60 tahun pernikahan.',
+  title: 'Undangan Ibadah Syukur & Peringatan 60 Tahun Pernikahan Jakub dan Susana',
+  description: '',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
